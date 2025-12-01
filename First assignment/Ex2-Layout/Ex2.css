@@ -1,0 +1,62 @@
+.horizontal-button button{
+   background-color:rgb(44, 66, 238);
+   width: 90px;
+   height: 40px;
+   color: white;
+   border:none;
+   
+}
+.horizontal-button{
+ display: flex;
+ flex-direction: row;
+}
+.radi-l{
+ border-top-left-radius:10px ;
+ border-bottom-left-radius: 10px;
+}
+.radi-r{
+ border-top-right-radius: 10px;
+ border-bottom-right-radius: 10px;
+}
+.s-hori-button{
+ display: flex;
+ background-color: rgb(255, 255, 255);
+ margin-top: 1em;
+ 
+}
+.s-hori-button button{
+  border: 1px solid grey;
+   width: 50px;
+   height: 30px;
+}
+.l{
+ background-color: grey;
+ color:white;
+}
+.r-l{
+ border-top-left-radius:6px ;
+ border-bottom-left-radius: 6px;
+}
+#r-r{
+ border-top-right-radius: 6px;
+ border-bottom-right-radius: 6px;
+}
+.Vertical-button{
+ display: flex;
+ flex-direction: column;
+}
+.Vertical-button button{
+   background-color:rgb(44, 66, 238);
+   width: 90px;
+   height: 40px;
+   color: white;
+   border:none;
+}
+.Up-b{
+   border-top-left-radius: 10px;
+   border-top-right-radius: 10px;
+}
+.Down-b{
+   border-bottom-left-radius: 10px;
+   border-bottom-right-radius: 10px;
+}

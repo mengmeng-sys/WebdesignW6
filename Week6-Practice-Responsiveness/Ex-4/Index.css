@@ -1,0 +1,97 @@
+/* Basic layout so the wrapper is full width and centered */
+:root {
+  --gap: 16px;
+  --page-pad: 20px;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  padding: var(--page-pad);
+  background: #f7f7f7;
+  color: #111;
+}
+
+/* Wrapper to keep things tidy and not full-bleed on large screens */
+.wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  gap: var(--gap);
+}
+
+/* CONTENT area with the two spans */
+.content {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 18px;
+}
+
+/* Default styles for the two spans.
+   Default behavior: show .big (green); hide .small. */
+.content .big,
+.content .small {
+  display: inline-block;
+  padding: 14px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* initial default: show BIG, hide SMALL */
+.content .small { display: none; }      /* hidden by default */
+.content .big {
+  display: inline-block;
+  background: #2ecc71; /* green */
+  color: white;
+}
+
+/* ---- MEDIA RULE: show BIG when viewport is at least 792px wide AND at least 516px high ---- */
+@media only screen and (min-width: 792px) and (min-height: 516px) {
+  .content .big { display: inline-block; background: #2ecc71; } /* green */
+  .content .small { display: none; }
+}
+
+/* ---- MEDIA RULE: show SMALL when viewport width is 350px or less AND height is 516px or less ----
+     (This hides .big and shows .small.) */
+@media only screen and (max-width: 350px) and (max-height: 516px) {
+  .content .big { display: none; }
+  .content .small {
+    display: inline-block;
+    background: #e74c3c; /* red */
+    color: white;
+    font-size: 16px;
+  }
+}
+
+/* If you want an explicit fallback for narrow widths where height is larger than 516,
+   you can add another query. The code above follows your exact request for "under 350x516"
+   and "792x516". */
+
+/* ---------------------------
+   Part 2 — clamp() example box
+   --------------------------- */
+.clamp-section {
+  padding: 8px 0 40px 0;
+}
+
+.green-box {
+  /* Restrict width with clamp:
+     - never smaller than 300px
+     - preferred: 100% of container
+     - never bigger than 800px */
+  width: clamp(300px, 100%, 800px);
+
+  /* simple height for display */
+  height: 200px;
+  background: #1abc9c;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #033;
+  font-weight: 600;
+}

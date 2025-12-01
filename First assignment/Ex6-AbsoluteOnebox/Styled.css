@@ -1,0 +1,36 @@
+.container{
+ width: 200px;
+ height: 200px;
+ margin-left: 3em;
+ background-color: rgb(182, 182, 182);
+ position: relative;
+}
+.box{
+ position: absolute;
+ width: 100px;
+ height: 100px;
+ background-color: coral;
+ top: 50px;
+ right: 150px;
+ 
+ translate: translate(-50%,-50%);
+}
+
+.container2{
+ margin-top: 3em;
+ width: 200px;
+ height: 200px;
+ margin-left: 3em;
+ background-color: rgb(182, 182, 182);
+ position: relative;
+}
+.box1{
+ position: absolute;
+ width: 100px;
+ height: 100px;
+ background-color: coral;
+ top: 150px;
+ right: 50px;
+ 
+ translate: translate(-50%,-50%);
+}

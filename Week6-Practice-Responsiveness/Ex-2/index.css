@@ -1,0 +1,59 @@
+/* NAVBAR MAIN */
+.navbar {
+  background: #333;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between; /* logo left, hamburger right */
+  align-items: center;
+}
+
+/* NAV LINKS (desktop) */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* HIDE the checkbox completely */
+#menu-toggle {
+  display: none;
+}
+
+/* Hamburger icon (hidden in desktop) */
+.hamburger {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* ---- MOBILE STYLE ---- */
+@media (max-width: 768px) {
+
+  /* Hide horizontal menu */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #444;
+    padding: 20px;
+    margin-top: 10px;
+    width: 100%;
+  }
+
+  /* Show hamburger */
+  .hamburger {
+    display: block;
+  }
+
+  /* If checkbox is checked → show menu */
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+}
